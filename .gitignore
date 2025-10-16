@@ -1,0 +1,65 @@
+cat > .gitignore << 'EOF'
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs.txt
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+tmp/
+temp/
+/tmp
+*.tmp
+*.temp
+
+# Build outputs
+dist/
+build/
+
+# Generated PDFs
+*.pdf
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Chromium (Puppeteer downloads)
+.local-chromium/
+
+# Cache
+.cache/
+.eslintcache
+EOF
